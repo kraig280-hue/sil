@@ -1,0 +1,13 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.4",
+  "Category": "Games",
+  "Description": "Elemi & The Fading Melody - Vertical Slice foundation",
+  "Modules": [
+    {
+      "Name": "Elemi",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}
